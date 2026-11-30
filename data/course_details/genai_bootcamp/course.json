@@ -16,13 +16,14 @@
   "class_type": [],
   "career_support": [],
   "cohort_info": {
-    "cohort_number": "11",
-    "starts_on": "Dec 4"
+    "cohort_number": "12",
+    "starts_on": "Jan 1"
   },
   "fee": {
-    "current_price": "₹34999",
-    "original_price": "₹39999",
-    "emi_from": "₹1421/month",
+    "current_price": "₹41999",
+    "original_price": "₹54999",
+    "emi_from": "₹2076/month",
+    "price_increase_info": "Price increase from 6",
     "discounts": []
   },
   "live_class_schedule": [],
@@ -166,113 +167,141 @@
       "week": "1",
       "topics": [
         "Live Session : Kick-off Call",
-        "5 Dec | 5:30 AM-7:00 AM",
-        "Fika - Meet your cohort",
-        "6 Dec | 8:30 AM-10:00 AM"
+        "2 Jan | 2:30 PM-4:00 PM"
       ],
       "tools": []
     },
     {
       "week": "2",
       "topics": [
-        "LLMs: How they Work & how to choose models",
-        "12 Dec | 5:00 AM-7:00 AM",
-        "Prompt Engineering: different techniques",
-        "12 Dec | 8:30 AM-10:30 AM",
-        "Build Hours: Building AI prototypes (frontend)",
-        "13 Dec | 5:00 AM-7:00 AM",
-        "Build Hours: Building AI prototypes (backend)",
-        "13 Dec | 8:30 AM-10:30 AM"
+        "Fika - Meet your cohort",
+        "7 Jan | 2:30 PM-3:30 PM",
+        "APIs, Webhooks & SDKs",
+        "9 Jan | 5:00 AM-7:00 AM",
+        "System Design Concepts",
+        "9 Jan | 8:30 AM-10:30 AM",
+        "Build Hours: Building with APIs",
+        "10 Jan | 5:00 AM-7:00 AM",
+        "Build Hours: Learning to Deploy",
+        "10 Jan | 8:30 AM-10:30 AM"
       ],
       "tools": []
     },
     {
       "week": "3",
       "topics": [
-        "RAG fundamentals & types",
-        "19 Dec | 5:00 AM-7:00 AM",
-        "Advanced RAGs: Graph & Vector RAGs",
-        "19 Dec | 8:30 AM-10:30 AM",
-        "Build Hours: Building a RAG Chatbot",
-        "20 Dec | 5:00 AM-7:00 AM",
-        "Build Hours: Building a Graph RAG in production",
-        "20 Dec | 8:30 AM-10:30 AM"
+        "LLMs: How they Work & how to choose models",
+        "16 Jan | 5:00 AM-7:00 AM",
+        "Prompt Engineering: different techniques",
+        "16 Jan | 8:30 AM-10:30 AM",
+        "Build Hours: Building AI prototypes (frontend)",
+        "17 Jan | 5:00 AM-7:00 AM",
+        "Build Hours: Building AI prototypes (backend)",
+        "17 Jan | 8:30 AM-10:30 AM"
       ],
       "tools": []
     },
     {
       "week": "4",
       "topics": [
-        "Demo Day 1 - RAG Chatbot",
-        "24 Dec | 2:30 PM-4:30 PM",
-        "Context Engineering: Sessions, Memory, Tools",
-        "26 Dec | 5:00 AM-7:00 AM",
-        "AI workflows, Agents & MCP",
-        "26 Dec | 8:30 AM-10:30 AM",
-        "Build Hours: Building linear workflows (with Langchain)",
-        "27 Dec | 5:00 AM-7:00 AM",
-        "Build Hours: Building Agents (with LangGraph)",
-        "27 Dec | 8:30 AM-10:30 AM"
+        "Demo Day 1",
+        "21 Jan | 2:30 PM-4:30 PM",
+        "Live Session: RAG fundamentals & types",
+        "23 Jan | 5:00 AM-7:00 AM",
+        "Live Session: Advanced RAGs: Graph & Vector RAGs",
+        "23 Jan | 8:30 AM-10:30 AM",
+        "Build Hours: Building a RAG Chatbot",
+        "24 Jan | 5:00 AM-7:00 AM",
+        "Build Hours: Building a Graph RAG in production",
+        "24 Jan | 8:30 AM-10:30 AM"
       ],
       "tools": []
     },
     {
       "week": "5",
       "topics": [
-        "Multi-Agent and sub-agent architectures",
-        "2 Jan | 5:00 AM-7:00 AM",
-        "Agent Orchestration, Loops & Harness Engineering",
-        "2 Jan | 8:30 AM-10:30 AM",
-        "Build Hours: Building multi-agents (with LangGraph)",
-        "3 Jan | 5:00 AM-7:00 AM",
-        "Build Hours: Running parallel agents",
-        "3 Jan | 8:30 AM-10:30 AM"
+        "Context Engineering: Sessions, Memory, Tools",
+        "30 Jan | 5:00 AM-7:00 AM",
+        "AI workflows, Agents & MCP",
+        "30 Jan | 8:30 AM-10:30 AM",
+        "Build Hours: Building linear workflows (with Langchain)",
+        "31 Jan | 5:00 AM-7:00 AM",
+        "Build Hours: Building Agents (with LangGraph)",
+        "31 Jan | 8:30 AM-10:30 AM"
       ],
       "tools": []
     },
     {
       "week": "6",
       "topics": [
+        "Demo Day 2",
+        "4 Feb | 2:30 PM-4:30 PM",
         "Live Session: AI Evals - Understanding failure modes",
-        "9 Jan | 5:00 AM-7:00 AM",
+        "6 Feb | 5:00 AM-7:00 AM",
         "Live Session: AI Evals - How to Test AI Products",
-        "9 Jan | 8:30 AM-10:30 AM"
+        "6 Feb | 8:30 AM-10:30 AM",
+        "Build Hours: Creating test set and baseline score",
+        "7 Feb | 5:00 AM-7:00 AM",
+        "Build Hours: Building LLM judge & regression suite",
+        "7 Feb | 8:30 AM-10:30 AM"
       ],
       "tools": []
     },
     {
       "week": "7",
       "topics": [
-        "Demo Day 2",
-        "14 Jan | 2:30 PM-4:30 PM",
-        "Live Session: Claude Code - setup, memory, project file structure",
-        "16 Jan | 5:00 AM-7:00 AM",
-        "Live Session: Claude Code - Skills, / commands, MCPs",
-        "16 Jan | 8:30 AM-10:30 AM",
-        "Live Session: Claude Code - Managed Agents & sub-agents",
-        "17 Jan | 5:00 AM-7:00 AM",
-        "Live Session : Claude Code - Dynamic Workflows",
-        "17 Jan | 8:30 AM-10:30 AM"
+        "Anatomy of an agent harness",
+        "13 Feb | 5:00 AM-7:00 AM",
+        "Agent Security & Observability",
+        "13 Feb | 8:30 AM-10:30 AM",
+        "Build Hours: Building a Harness Framework (Part 1)",
+        "14 Feb | 5:00 AM-7:00 AM",
+        "Build Hours: Building a Harness Framework (Part 2)",
+        "14 Feb | 8:30 AM-10:30 AM"
       ],
       "tools": []
     },
     {
       "week": "8",
       "topics": [
-        "Building with Hermes: persistent orchestration",
-        "23 Jan | 5:00 AM-7:00 AM",
-        "Building with Hermes: Building an AI personal assistant",
-        "23 Jan | 8:30 AM-10:30 AM"
+        "Multi-Agent architectures",
+        "20 Feb | 5:00 AM-7:00 AM",
+        "Shipping to production: cost/security/monitoring",
+        "20 Feb | 8:30 AM-10:30 AM",
+        "Build Hours: Building a two-agent system",
+        "21 Feb | 5:00 AM-7:00 AM",
+        "Build Hours: Building a multi-agent system",
+        "21 Feb | 8:30 AM-10:30 AM"
       ],
       "tools": []
     },
     {
       "week": "9",
       "topics": [
+        "Claude Code: setup, memory, project file structure",
+        "27 Feb | 5:00 AM-7:00 AM",
+        "Claude Code: Skills, / commands, MCPs",
+        "27 Feb | 8:30 AM-10:30 AM",
+        "Claude Code: Managed Agents & sub-agents",
+        "28 Feb | 5:00 AM-7:00 AM",
+        "Claude Code: Dynamic Workflows",
+        "28 Feb | 8:30 AM-10:30 AM"
+      ],
+      "tools": []
+    },
+    {
+      "week": "10",
+      "topics": [
         "Demo Day 3",
-        "18 Feb | 2:30 PM-4:30 PM",
+        "2 Mar | 2:30 PM-4:30 PM"
+      ],
+      "tools": []
+    },
+    {
+      "week": "11",
+      "topics": [
         "Build Hours: Capstone Project Guidance",
-        "20 Feb | 2:30 PM-4:30 PM",
+        "19 Mar | 5:00 AM-7:00 AM",
         "Frequently Asked Questions",
         "Do I need a technical or coding background to join?",
         "What experience level is ideal for this bootcamp?",
@@ -283,7 +312,9 @@
         "Which tools will I learn?",
         "How are projects evaluated?",
         "Will I work on real-world projects?",
-        "What makes this different from free YouTube tutorials?"
+        "What makes this different from free YouTube tutorials?",
+        "Do you provide career support?",
+        "Will this help me get a job or promotion?"
       ],
       "tools": []
     }
@@ -395,7 +426,7 @@
     "curated jobs"
   ],
   "source": "merged",
-  "last_updated": "2026-11-29T18:24:54.469937Z",
+  "last_updated": "2026-11-30T23:01:35.438693Z",
   "source_url": "https://nextleap.app/course/generative-ai-course",
   "total_learning_hours": "60+ hours",
   "live_classes_hours": "60+ hours",
