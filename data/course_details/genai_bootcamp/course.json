@@ -167,7 +167,7 @@
       "week": "1",
       "topics": [
         "Live Session : Kick-off Call",
-        "2 Jan | 2:30 PM-4:00 PM"
+        "2 Jan | 8:00 PM-9:30 PM"
       ],
       "tools": []
     },
@@ -175,15 +175,15 @@
       "week": "2",
       "topics": [
         "Fika - Meet your cohort",
-        "7 Jan | 2:30 PM-3:30 PM",
+        "7 Jan | 8:00 PM-9:00 PM",
         "APIs, Webhooks & SDKs",
-        "9 Jan | 5:00 AM-7:00 AM",
+        "9 Jan | 10:30 AM-12:30 PM",
         "System Design Concepts",
-        "9 Jan | 8:30 AM-10:30 AM",
+        "9 Jan | 2:00 PM-4:00 PM",
         "Build Hours: Building with APIs",
-        "10 Jan | 5:00 AM-7:00 AM",
+        "10 Jan | 10:30 AM-12:30 PM",
         "Build Hours: Learning to Deploy",
-        "10 Jan | 8:30 AM-10:30 AM"
+        "10 Jan | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -191,13 +191,13 @@
       "week": "3",
       "topics": [
         "LLMs: How they Work & how to choose models",
-        "16 Jan | 5:00 AM-7:00 AM",
+        "16 Jan | 10:30 AM-12:30 PM",
         "Prompt Engineering: different techniques",
-        "16 Jan | 8:30 AM-10:30 AM",
+        "16 Jan | 2:00 PM-4:00 PM",
         "Build Hours: Building AI prototypes (frontend)",
-        "17 Jan | 5:00 AM-7:00 AM",
+        "17 Jan | 10:30 AM-12:30 PM",
         "Build Hours: Building AI prototypes (backend)",
-        "17 Jan | 8:30 AM-10:30 AM"
+        "17 Jan | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -205,15 +205,15 @@
       "week": "4",
       "topics": [
         "Demo Day 1",
-        "21 Jan | 2:30 PM-4:30 PM",
+        "21 Jan | 8:00 PM-10:00 PM",
         "Live Session: RAG fundamentals & types",
-        "23 Jan | 5:00 AM-7:00 AM",
+        "23 Jan | 10:30 AM-12:30 PM",
         "Live Session: Advanced RAGs: Graph & Vector RAGs",
-        "23 Jan | 8:30 AM-10:30 AM",
+        "23 Jan | 2:00 PM-4:00 PM",
         "Build Hours: Building a RAG Chatbot",
-        "24 Jan | 5:00 AM-7:00 AM",
+        "24 Jan | 10:30 AM-12:30 PM",
         "Build Hours: Building a Graph RAG in production",
-        "24 Jan | 8:30 AM-10:30 AM"
+        "24 Jan | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -221,13 +221,13 @@
       "week": "5",
       "topics": [
         "Context Engineering: Sessions, Memory, Tools",
-        "30 Jan | 5:00 AM-7:00 AM",
+        "30 Jan | 10:30 AM-12:30 PM",
         "AI workflows, Agents & MCP",
-        "30 Jan | 8:30 AM-10:30 AM",
+        "30 Jan | 2:00 PM-4:00 PM",
         "Build Hours: Building linear workflows (with Langchain)",
-        "31 Jan | 5:00 AM-7:00 AM",
+        "31 Jan | 10:30 AM-12:30 PM",
         "Build Hours: Building Agents (with LangGraph)",
-        "31 Jan | 8:30 AM-10:30 AM"
+        "31 Jan | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -235,15 +235,15 @@
       "week": "6",
       "topics": [
         "Demo Day 2",
-        "4 Feb | 2:30 PM-4:30 PM",
+        "4 Feb | 8:00 PM-10:00 PM",
         "Live Session: AI Evals - Understanding failure modes",
-        "6 Feb | 5:00 AM-7:00 AM",
+        "6 Feb | 10:30 AM-12:30 PM",
         "Live Session: AI Evals - How to Test AI Products",
-        "6 Feb | 8:30 AM-10:30 AM",
+        "6 Feb | 2:00 PM-4:00 PM",
         "Build Hours: Creating test set and baseline score",
-        "7 Feb | 5:00 AM-7:00 AM",
+        "7 Feb | 10:30 AM-12:30 PM",
         "Build Hours: Building LLM judge & regression suite",
-        "7 Feb | 8:30 AM-10:30 AM"
+        "7 Feb | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -251,13 +251,13 @@
       "week": "7",
       "topics": [
         "Anatomy of an agent harness",
-        "13 Feb | 5:00 AM-7:00 AM",
+        "13 Feb | 10:30 AM-12:30 PM",
         "Agent Security & Observability",
-        "13 Feb | 8:30 AM-10:30 AM",
+        "13 Feb | 2:00 PM-4:00 PM",
         "Build Hours: Building a Harness Framework (Part 1)",
-        "14 Feb | 5:00 AM-7:00 AM",
+        "14 Feb | 10:30 AM-12:30 PM",
         "Build Hours: Building a Harness Framework (Part 2)",
-        "14 Feb | 8:30 AM-10:30 AM"
+        "14 Feb | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -265,13 +265,13 @@
       "week": "8",
       "topics": [
         "Multi-Agent architectures",
-        "20 Feb | 5:00 AM-7:00 AM",
+        "20 Feb | 10:30 AM-12:30 PM",
         "Shipping to production: cost/security/monitoring",
-        "20 Feb | 8:30 AM-10:30 AM",
+        "20 Feb | 2:00 PM-4:00 PM",
         "Build Hours: Building a two-agent system",
-        "21 Feb | 5:00 AM-7:00 AM",
+        "21 Feb | 10:30 AM-12:30 PM",
         "Build Hours: Building a multi-agent system",
-        "21 Feb | 8:30 AM-10:30 AM"
+        "21 Feb | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -279,13 +279,13 @@
       "week": "9",
       "topics": [
         "Claude Code: setup, memory, project file structure",
-        "27 Feb | 5:00 AM-7:00 AM",
+        "27 Feb | 10:30 AM-12:30 PM",
         "Claude Code: Skills, / commands, MCPs",
-        "27 Feb | 8:30 AM-10:30 AM",
+        "27 Feb | 2:00 PM-4:00 PM",
         "Claude Code: Managed Agents & sub-agents",
-        "28 Feb | 5:00 AM-7:00 AM",
+        "28 Feb | 10:30 AM-12:30 PM",
         "Claude Code: Dynamic Workflows",
-        "28 Feb | 8:30 AM-10:30 AM"
+        "28 Feb | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -293,7 +293,7 @@
       "week": "10",
       "topics": [
         "Demo Day 3",
-        "2 Mar | 2:30 PM-4:30 PM"
+        "2 Mar | 8:00 PM-10:00 PM"
       ],
       "tools": []
     },
@@ -301,7 +301,7 @@
       "week": "11",
       "topics": [
         "Build Hours: Capstone Project Guidance",
-        "19 Mar | 5:00 AM-7:00 AM",
+        "19 Mar | 10:30 AM-12:30 PM",
         "Frequently Asked Questions",
         "Do I need a technical or coding background to join?",
         "What experience level is ideal for this bootcamp?",
@@ -426,7 +426,7 @@
     "curated jobs"
   ],
   "source": "merged",
-  "last_updated": "2026-12-03T12:09:47.608412Z",
+  "last_updated": "2026-12-04T18:33:43.066346Z",
   "source_url": "https://nextleap.app/course/generative-ai-course",
   "total_learning_hours": "60+ hours",
   "live_classes_hours": "60+ hours",

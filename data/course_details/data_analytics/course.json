@@ -199,7 +199,7 @@
       "week": "1",
       "topics": [
         "Kick Off Call",
-        "2 Jan | 10:30 AM-12:00 PM"
+        "2 Jan | 4:00 PM-5:30 PM"
       ],
       "tools": []
     },
@@ -207,7 +207,7 @@
       "week": "2",
       "topics": [
         "FIKA : Meet your cohort",
-        "6 Jan | 1:30 PM-2:30 PM"
+        "6 Jan | 7:00 PM-8:00 PM"
       ],
       "tools": []
     },
@@ -215,11 +215,11 @@
       "week": "3",
       "topics": [
         "Excel: Data Cleaning",
-        "16 Jan | 8:30 AM-10:30 AM",
+        "16 Jan | 2:00 PM-4:00 PM",
         "Meet your Mentor + Milestone 1 Guidance",
-        "17 Jan | 5:00 AM-7:00 AM",
+        "17 Jan | 10:30 AM-12:30 PM",
         "Excel: Functions",
-        "17 Jan | 8:30 AM-10:30 AM"
+        "17 Jan | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -227,13 +227,13 @@
       "week": "4",
       "topics": [
         "Excel: Conditional Functions",
-        "23 Jan | 5:00 AM-7:00 AM",
+        "23 Jan | 10:30 AM-12:30 PM",
         "Excel: LOOKUP Functions",
-        "23 Jan | 8:30 AM-10:30 AM",
+        "23 Jan | 2:00 PM-4:00 PM",
         "Mentor Lab: Milestone 1 Feedback",
-        "24 Jan | 5:00 AM-7:00 AM",
+        "24 Jan | 10:30 AM-12:30 PM",
         "Practice Test: Basics, Data Cleaning & Functions",
-        "24 Jan | 9:15 AM-10:30 AM"
+        "24 Jan | 2:45 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -241,13 +241,13 @@
       "week": "5",
       "topics": [
         "Excel: Pivot Tables",
-        "30 Jan | 5:00 AM-7:00 AM",
+        "30 Jan | 10:30 AM-12:30 PM",
         "Excel: Charts, Conditional Formatting & Dashboards",
-        "30 Jan | 8:30 AM-10:30 AM",
+        "30 Jan | 2:00 PM-4:00 PM",
         "Mentor Lab: Milestone 2 Guidance",
-        "31 Jan | 5:00 AM-7:00 AM",
+        "31 Jan | 10:30 AM-12:30 PM",
         "Practice Test: LOOKUP & Conditional Functions",
-        "31 Jan | 8:30 AM-10:30 AM"
+        "31 Jan | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -255,13 +255,13 @@
       "week": "6",
       "topics": [
         "SQL - Foundations",
-        "6 Feb | 5:00 AM-7:00 AM",
+        "6 Feb | 10:30 AM-12:30 PM",
         "SQL: Aggregate Functions",
-        "6 Feb | 8:30 AM-10:30 AM",
+        "6 Feb | 2:00 PM-4:00 PM",
         "Mentor Lab: Milestone 2 Feedback",
-        "7 Feb | 5:00 AM-7:00 AM",
+        "7 Feb | 10:30 AM-12:30 PM",
         "Practice Test: Entire Excel Module",
-        "7 Feb | 8:30 AM-10:30 AM"
+        "7 Feb | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -269,13 +269,13 @@
       "week": "7",
       "topics": [
         "SQL - INNER JOIN, LEFT JOIN",
-        "13 Feb | 5:00 AM-7:00 AM",
+        "13 Feb | 10:30 AM-12:30 PM",
         "SQL: RIGHT JOIN, SELF JOIN",
-        "13 Feb | 8:30 AM-10:30 AM",
+        "13 Feb | 2:00 PM-4:00 PM",
         "Mentor Lab: Milestone 3 Guidance",
-        "14 Feb | 5:30 AM-7:00 AM",
+        "14 Feb | 11:00 AM-12:30 PM",
         "Practice Test: Aggregate Functions",
-        "14 Feb | 9:30 AM-11:30 AM"
+        "14 Feb | 3:00 PM-5:00 PM"
       ],
       "tools": []
     },
@@ -283,13 +283,13 @@
       "week": "8",
       "topics": [
         "SQL - Sub-queries",
-        "20 Feb | 5:00 AM-7:00 AM",
+        "20 Feb | 10:30 AM-12:30 PM",
         "SQL: CTEs",
-        "20 Feb | 8:30 AM-10:30 AM",
+        "20 Feb | 2:00 PM-4:00 PM",
         "Mentor Lab: Milestone 3 Feedback",
-        "21 Feb | 5:30 AM-7:00 AM",
+        "21 Feb | 11:00 AM-12:30 PM",
         "Practice Test: JOINS",
-        "21 Feb | 8:30 AM-10:30 AM"
+        "21 Feb | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -297,13 +297,13 @@
       "week": "9",
       "topics": [
         "SQL - Window Functions",
-        "27 Feb | 5:00 AM-7:00 AM",
+        "27 Feb | 10:30 AM-12:30 PM",
         "SQL - Window Functions Contd.",
-        "27 Feb | 8:30 AM-10:30 AM",
+        "27 Feb | 2:00 PM-4:00 PM",
         "Mentor Lab: Milestone 4 Guidance",
-        "28 Feb | 5:30 AM-7:00 AM",
+        "28 Feb | 11:00 AM-12:30 PM",
         "Practice Test: Sub-Queries & CTEs",
-        "28 Feb | 8:30 AM-10:30 AM"
+        "28 Feb | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -311,13 +311,13 @@
       "week": "10",
       "topics": [
         "Tableau: Loading & Data Cleaning",
-        "6 Mar | 5:00 AM-7:00 AM",
+        "6 Mar | 10:30 AM-12:30 PM",
         "Tableau: Aggregation & Filters",
-        "6 Mar | 8:30 AM-10:30 AM",
+        "6 Mar | 2:00 PM-4:00 PM",
         "Mentor Lab: Milestone 4 Feedback",
-        "7 Mar | 5:30 AM-7:00 AM",
+        "7 Mar | 11:00 AM-12:30 PM",
         "Practice Test: Window Functions",
-        "7 Mar | 8:30 AM-10:30 AM"
+        "7 Mar | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -325,13 +325,13 @@
       "week": "11",
       "topics": [
         "Tableau: Charts",
-        "13 Mar | 5:00 AM-7:00 AM",
+        "13 Mar | 10:30 AM-12:30 PM",
         "Tableau: LOD expressions & Dashboarding",
-        "13 Mar | 8:30 AM-10:30 AM",
+        "13 Mar | 2:00 PM-4:00 PM",
         "Mentor Lab: Milestone 5 Guidance",
-        "14 Mar | 5:30 AM-7:00 AM",
+        "14 Mar | 11:00 AM-12:30 PM",
         "Practice Test: Entire SQL Module",
-        "14 Mar | 8:30 AM-10:30 AM"
+        "14 Mar | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -339,13 +339,13 @@
       "week": "12",
       "topics": [
         "Python: Essentials",
-        "20 Mar | 5:00 AM-7:00 AM",
+        "20 Mar | 10:30 AM-12:30 PM",
         "Python: DataFrame Operations & Data Cleaning",
-        "20 Mar | 8:30 AM-10:30 AM",
+        "20 Mar | 2:00 PM-4:00 PM",
         "Mentor Lab: Milestone 5 Feedback",
-        "21 Mar | 5:30 AM-7:00 AM",
+        "21 Mar | 11:00 AM-12:30 PM",
         "Practice Test: Entire SQL Module",
-        "21 Mar | 8:30 AM-10:30 AM"
+        "21 Mar | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -353,13 +353,13 @@
       "week": "13",
       "topics": [
         "Python: GroupBy, Aggregation & ReShaping",
-        "27 Mar | 5:00 AM-7:00 AM",
+        "27 Mar | 10:30 AM-12:30 PM",
         "Python: Merging, Joining & apply/map/NumPy",
-        "27 Mar | 8:30 AM-10:30 AM",
+        "27 Mar | 2:00 PM-4:00 PM",
         "Mentor Lab: Milestone 6 Guidance",
-        "28 Mar | 5:30 AM-7:00 AM",
+        "28 Mar | 11:00 AM-12:30 PM",
         "Practice Test: Python & Pandas Foundations",
-        "28 Mar | 8:30 AM-10:30 AM"
+        "28 Mar | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -367,13 +367,13 @@
       "week": "14",
       "topics": [
         "Python: EDA & Data Visualisation",
-        "3 Apr | 5:00 AM-7:00 AM",
+        "3 Apr | 10:30 AM-12:30 PM",
         "Python: Scripting & Automation",
-        "3 Apr | 8:30 AM-10:30 AM",
+        "3 Apr | 2:00 PM-4:00 PM",
         "Mentor Lab: Milestone 6 Feedback",
-        "4 Apr | 5:00 AM-7:00 AM",
+        "4 Apr | 10:30 AM-12:30 PM",
         "Practice Test: Data Manipulation & Aggregation",
-        "4 Apr | 8:30 AM-10:30 AM"
+        "4 Apr | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -381,13 +381,13 @@
       "week": "15",
       "topics": [
         "AI: Intro to LLMs",
-        "17 Apr | 8:30 AM-10:30 AM",
+        "17 Apr | 2:00 PM-4:00 PM",
         "AI: Prompt Engineering",
-        "17 Apr | 8:30 AM-10:30 AM",
+        "17 Apr | 2:00 PM-4:00 PM",
         "AI Build Hours:",
-        "18 Apr | 5:00 AM-7:00 AM",
+        "18 Apr | 10:30 AM-12:30 PM",
         "AI Build Hours:",
-        "18 Apr | 8:30 AM-10:30 AM"
+        "18 Apr | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -395,13 +395,13 @@
       "week": "16",
       "topics": [
         "AI: RAGs",
-        "24 Apr | 5:00 AM-7:00 AM",
+        "24 Apr | 10:30 AM-12:30 PM",
         "AI: Workflow automations",
-        "24 Apr | 8:30 AM-10:30 AM",
+        "24 Apr | 2:00 PM-4:00 PM",
         "AI Build Hours: Building Workflow Automations",
-        "25 Apr | 5:00 AM-7:00 AM",
+        "25 Apr | 10:30 AM-12:30 PM",
         "AI Build Hours: Building a RAG Pipeline",
-        "25 Apr | 8:30 AM-10:30 AM"
+        "25 Apr | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -409,13 +409,13 @@
       "week": "17",
       "topics": [
         "Interview Prep: RCAs",
-        "1 May | 5:00 AM-7:00 AM",
+        "1 May | 10:30 AM-12:30 PM",
         "Interview Prep: Guesstimates",
-        "1 May | 8:30 AM-10:30 AM",
+        "1 May | 2:00 PM-4:00 PM",
         "Mock Interviews: Guesstimates",
-        "2 May | 5:00 AM-7:00 AM",
+        "2 May | 10:30 AM-12:30 PM",
         "Mock Interviews: RCAs",
-        "2 May | 8:30 AM-10:30 AM"
+        "2 May | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -423,13 +423,13 @@
       "week": "18",
       "topics": [
         "Interview Prep: Metrics",
-        "8 May | 5:00 AM-7:00 AM",
+        "8 May | 10:30 AM-12:30 PM",
         "Interview Prep: SQL",
-        "8 May | 8:30 AM-10:30 AM",
+        "8 May | 2:00 PM-4:00 PM",
         "Mock Interviews: Metrics",
-        "9 May | 5:00 AM-7:00 AM",
+        "9 May | 10:30 AM-12:30 PM",
         "Mock Interviews: SQL",
-        "9 May | 8:30 AM-10:30 AM",
+        "9 May | 2:00 PM-4:00 PM",
         "Frequently Asked Questions",
         "What is the NextLeap Data Analyst Fellowship?",
         "Who is eligible to apply for the NextLeap Data Analyst Fellowship?",
@@ -458,7 +458,7 @@
     "mock interviews"
   ],
   "source": "merged",
-  "last_updated": "2026-12-03T12:09:47.605341Z",
+  "last_updated": "2026-12-04T18:33:43.064001Z",
   "source_url": "https://nextleap.app/course/data-analyst-course",
   "mode": "Live sessions on Zoom",
   "timeline": "4 months",
