@@ -23,9 +23,10 @@
     "starts_on": "Jan 1"
   },
   "fee": {
-    "current_price": "₹41999",
+    "current_price": "₹42999",
     "original_price": "₹54999",
     "emi_from": "₹2076/month",
+    "price_increase_info": "Price increase from 13",
     "discounts": []
   },
   "live_class_schedule": [],
@@ -576,7 +577,7 @@
     "mock interviews"
   ],
   "source": "merged",
-  "last_updated": "2026-12-06T18:24:16.814784Z",
+  "last_updated": "2026-12-07T23:28:34.873072Z",
   "source_url": "https://nextleap.app/course/ui-ux-design-course",
   "total_live_classes": "100+ hours",
   "live_classes": "100+ hours",
