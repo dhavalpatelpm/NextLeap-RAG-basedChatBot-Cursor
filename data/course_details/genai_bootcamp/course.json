@@ -23,7 +23,6 @@
     "current_price": "₹43999",
     "original_price": "₹54999",
     "emi_from": "₹2076/month",
-    "price_increase_info": "Price increase from 20",
     "discounts": []
   },
   "live_class_schedule": [],
@@ -426,7 +425,7 @@
     "curated jobs"
   ],
   "source": "merged",
-  "last_updated": "2026-12-19T15:17:36.707438Z",
+  "last_updated": "2026-12-20T15:30:29.609211Z",
   "source_url": "https://nextleap.app/course/generative-ai-course",
   "total_learning_hours": "60+ hours",
   "live_classes_hours": "60+ hours",
