@@ -19,13 +19,14 @@
   "placement_support_detail": "Clear the cut-off marks in your graduation project to get access to jobs at our partner companies\nMock Interviews\nResume Reviews\nInterview with Hiring Partners\nYour Future Job Title\nUI/UX Designer\nAverage Salary\n8-12 Lakhs\nHighest Salary of past learners at NextLeap\n31 Lakhs\nSuccess Stories\nFresher\nGraphic Designer\nFreelance/Unconventional\nDebrupa Nag\nIndian Institute of Information Technology, Nagpur\nCodeChef\nProduct Designer\nHarsh Singhal\nVellore Institute of Technology\nDatadash\nProduct Designer\nSrineha Gaddam\nVellore Institute of Technology\nParadigmIT\nUX Designer\nAnay Rajguru\nVellore Institute of Technology\nScaler Academy\nProduct Designer\nPrerana Chhallani\nJECRC University\nTeknobuilt\nProduct Designer\nNeha Kalonia\nPost Graduate Government College for Girls\nRootandleaves\nVisual Designer\nSoham Poddar\nSRM University\nThokbajaar\nSenior Product Designer\nSahil Jain\nCollege of Hospitality Administration\nCyble Inc",
   "career_support": [],
   "cohort_info": {
-    "cohort_number": "36",
-    "starts_on": "Jan 1"
+    "cohort_number": "37",
+    "starts_on": "Feb 5"
   },
   "fee": {
-    "current_price": "₹44990",
+    "current_price": "₹41999",
     "original_price": "₹54999",
-    "emi_from": "₹2076/month",
+    "emi_from": "₹1577/month",
+    "price_increase_info": "Price increase from 3",
     "discounts": []
   },
   "live_class_schedule": [],
@@ -200,7 +201,7 @@
       "week": "1",
       "topics": [
         "Kick-off Call",
-        "2 Jan | 11:00 AM-12:30 PM"
+        "6 Feb | 11:00 AM-12:30 PM"
       ],
       "tools": []
     },
@@ -208,13 +209,13 @@
       "week": "2",
       "topics": [
         "Systems Thinking",
-        "9 Jan | 10:30 AM-12:30 PM",
+        "13 Feb | 10:30 AM-12:30 PM",
         "Mapping Business Outcomes to Product Outcomes",
-        "9 Jan | 2:00 PM-4:00 PM",
-        "Mentor Labs - Meet your mentor & Milestone 1 Guidance",
-        "10 Jan | 10:30 AM-12:30 PM",
+        "13 Feb | 2:00 PM-4:00 PM",
+        "Mentor Labs - Meet your Mentor & Milestone 1 Guidance (Romil)",
+        "14 Feb | 10:30 AM-12:30 PM",
         "Case Hours: KPI Trees (Swiggy)",
-        "10 Jan | 2:00 PM-4:00 PM"
+        "14 Feb | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -222,13 +223,13 @@
       "week": "3",
       "topics": [
         "Mapping Outcomes to Opportunities",
-        "16 Jan | 10:30 AM-12:30 PM",
+        "20 Feb | 10:30 AM-12:30 PM",
         "Deriving Insights from User Research",
-        "16 Jan | 2:00 PM-4:00 PM",
-        "Mentor Labs - Milestone 1 Feedback",
-        "17 Jan | 10:30 AM-12:30 PM",
+        "20 Feb | 2:00 PM-4:00 PM",
+        "Mentor Labs - Milestone 1 Feedback (Romil)",
+        "21 Feb | 10:30 AM-12:30 PM",
         "Case Hours: Segmentation (Peppo)",
-        "17 Jan | 2:00 PM-4:00 PM"
+        "21 Feb | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -236,13 +237,13 @@
       "week": "4",
       "topics": [
         "Problem Framing & Ideation",
-        "23 Jan | 10:30 AM-12:30 PM",
+        "27 Feb | 10:30 AM-12:30 PM",
         "Mindmapping Ideas",
-        "23 Jan | 2:00 PM-4:00 PM",
+        "27 Feb | 2:00 PM-4:00 PM",
         "Mentor Labs - Milestone 2 Guidance (Romil)",
-        "24 Jan | 10:30 AM-12:30 PM",
+        "28 Feb | 10:30 AM-12:30 PM",
         "Figma Hour: Introduction to Figma - Layers & Objects",
-        "24 Jan | 2:00 PM-4:00 PM"
+        "28 Feb | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -250,13 +251,13 @@
       "week": "5",
       "topics": [
         "User Flows & Wireframing",
-        "30 Jan | 10:30 AM-12:30 PM",
+        "6 Mar | 10:30 AM-12:30 PM",
         "UX Design Foundations",
-        "30 Jan | 2:00 PM-4:00 PM",
+        "6 Mar | 2:00 PM-4:00 PM",
         "Mentor Labs - Milestone 2 Feedback (Romil)",
-        "31 Jan | 10:30 AM-12:30 PM",
+        "7 Mar | 10:30 AM-12:30 PM",
         "Figma Hour - Typography & Text Styling",
-        "31 Jan | 2:00 PM-4:00 PM"
+        "7 Mar | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -264,13 +265,13 @@
       "week": "6",
       "topics": [
         "Visual Design Principles",
-        "6 Feb | 10:30 AM-12:30 PM",
+        "13 Mar | 10:30 AM-12:30 PM",
         "Visual Design Elements",
-        "6 Feb | 2:00 PM-4:00 PM",
+        "13 Mar | 2:00 PM-4:00 PM",
         "Mentor Labs - Milestone 3 Guidance (Romil)",
-        "7 Feb | 10:30 AM-12:30 PM",
+        "14 Mar | 10:30 AM-12:30 PM",
         "Figma Hours - Colours, Gradients & Styling",
-        "7 Feb | 2:00 PM-4:00 PM"
+        "14 Mar | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -278,13 +279,13 @@
       "week": "7",
       "topics": [
         "Visual Design Language",
-        "13 Feb | 10:30 AM-12:30 PM",
+        "20 Mar | 10:30 AM-12:30 PM",
         "Visual Design Language - 2",
-        "13 Feb | 2:00 PM-4:00 PM",
-        "Mentor Labs - Milestone 3 Feedback",
-        "14 Feb | 10:30 AM-12:30 PM",
+        "20 Mar | 2:00 PM-4:00 PM",
+        "Mentor Labs - Milestone 3 Feedback (Romil)",
+        "21 Mar | 10:30 AM-12:30 PM",
         "Figma Hours - Component Libraries",
-        "14 Feb | 2:00 PM-4:00 PM"
+        "21 Mar | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -292,13 +293,13 @@
       "week": "8",
       "topics": [
         "Inclusive Design Principles",
-        "20 Feb | 10:30 AM-12:30 PM",
+        "27 Mar | 10:30 AM-12:30 PM",
         "Building Design Systems",
-        "20 Feb | 2:00 PM-4:00 PM",
+        "27 Mar | 2:00 PM-4:00 PM",
         "Mentor Labs - Milestone 4 Guidance (Romil)",
-        "21 Feb | 10:30 AM-12:30 PM",
+        "28 Mar | 10:30 AM-12:30 PM",
         "Figma Hours - Component Libraries (contd.)",
-        "21 Feb | 2:00 PM-4:00 PM"
+        "28 Mar | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -306,13 +307,13 @@
       "week": "9",
       "topics": [
         "Android Material Design Deepdive",
-        "27 Feb | 10:30 AM-12:30 PM",
+        "3 Apr | 10:30 AM-12:30 PM",
         "Android Material Design Deepdive",
-        "27 Feb | 2:00 PM-4:00 PM",
+        "3 Apr | 2:00 PM-4:00 PM",
         "Mentor Labs - Milestone 4 Feedback (Romil)",
-        "28 Feb | 10:30 AM-12:30 PM",
+        "4 Apr | 10:30 AM-12:30 PM",
         "Figma Hours - Prototyping",
-        "28 Feb | 2:00 PM-4:00 PM"
+        "4 Apr | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -320,38 +321,38 @@
       "week": "10",
       "topics": [
         "Building a UX Design Portfolio",
-        "6 Mar | 10:30 AM-12:30 PM",
+        "10 Apr | 10:30 AM-12:30 PM",
         "Presenting a UX Design Case Study",
-        "6 Mar | 2:00 PM-4:00 PM",
+        "10 Apr | 2:00 PM-4:00 PM",
         "Mentor Labs - Milestone 5 Guidance (Romil)",
-        "7 Mar | 10:30 AM-12:20 PM",
+        "11 Apr | 10:30 AM-12:30 PM",
         "Figma Hours - Adaptive & Responsive Design Techniques",
-        "7 Mar | 2:00 PM-4:00 PM"
+        "11 Apr | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
     {
       "week": "11",
       "topics": [
-        "Agentic AI Design",
-        "13 Mar | 10:30 AM-1:30 PM",
+        "Agentic UX Design",
+        "17 Apr | 10:30 AM-1:30 PM",
         "Mentor Labs - Milestone 5 Feedback (Romil)",
-        "14 Mar | 10:30 AM-12:30 PM",
+        "18 Apr | 10:30 AM-12:30 PM",
         "Figma Hours - Shortcuts, Plugins & Version Control",
-        "14 Mar | 2:00 PM-4:00 PM"
+        "18 Apr | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
     {
       "week": "12",
       "topics": [
-        "20 Mar | 10:30 AM-12:30 PM",
+        "24 Apr | 10:30 AM-12:30 PM",
         "Building Design Systems with AI",
-        "20 Mar | 2:00 PM-4:00 PM",
+        "24 Apr | 2:00 PM-4:00 PM",
         "Claude Code in Design",
-        "21 Mar | 10:30 AM-12:30 PM",
+        "25 Apr | 10:30 AM-12:30 PM",
         "Prototyping using Figma Make",
-        "21 Mar | 2:00 PM-4:00 PM",
+        "25 Apr | 2:00 PM-4:00 PM",
         "Frequently Asked Questions",
         "What is the NextLeap UI/UX Designer Fellowship?",
         "What if I miss a live session?",
@@ -576,7 +577,7 @@
     "mock interviews"
   ],
   "source": "merged",
-  "last_updated": "2026-12-31T17:37:39.056090Z",
+  "last_updated": "2027-01-01T17:50:50.354517Z",
   "source_url": "https://nextleap.app/course/ui-ux-design-course",
   "total_live_classes": "100+ hours",
   "live_classes": "100+ hours",

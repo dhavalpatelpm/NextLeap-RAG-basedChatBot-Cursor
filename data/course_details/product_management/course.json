@@ -32,13 +32,14 @@
     "Career mentorship"
   ],
   "cohort_info": {
-    "cohort_number": "57",
-    "starts_on": "Jan 1"
+    "cohort_number": "58",
+    "starts_on": "Feb 5"
   },
   "fee": {
-    "current_price": "₹44990",
+    "current_price": "₹41999",
     "original_price": "₹54999",
     "emi_from": "₹2076/month",
+    "price_increase_info": "Price increase from 3",
     "discounts": []
   },
   "live_class_schedule": [],
@@ -245,37 +246,27 @@
       "week": "1",
       "topics": [
         "Kick off call",
-        "2 Jan | 4:00 PM-5:30 PM",
+        "6 Feb | 4:00 PM-5:30 PM",
         "Meet your Mentor",
-        "3 Jan | 10:30 AM-11:30 AM"
+        "7 Feb | 10:30 AM-11:30 AM"
       ],
       "tools": []
     },
     {
       "week": "2",
       "topics": [
-        "Systems Thinking",
-        "9 Jan | 10:30 AM-12:30 PM",
-        "Mapping Business Outcomes to Product Outcomes",
-        "9 Jan | 2:00 PM-4:00 PM",
         "Mentor Labs - Milestone 1 Guidance",
-        "10 Jan | 10:30 AM-12:30 PM",
-        "Case Hours: KPI Trees",
-        "10 Jan | 2:00 PM-4:00 PM"
+        "14 Feb | 10:30 AM-12:30 PM"
       ],
       "tools": []
     },
     {
       "week": "3",
       "topics": [
-        "Mapping Outcomes to Opportunities",
-        "16 Jan | 10:30 AM-12:30 PM",
-        "Deriving Insights from User Research",
-        "16 Jan | 2:00 PM-4:00 PM",
         "Mentor Lab - Milestone 1 Feedback",
-        "17 Jan | 10:30 AM-12:30 PM",
-        "Case hours - Segmenting for Scale",
-        "17 Jan | 2:00 PM-4:00 PM"
+        "21 Feb | 10:30 AM-12:30 PM",
+        "Case hours - Segmentation",
+        "21 Feb | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -283,13 +274,13 @@
       "week": "4",
       "topics": [
         "Problem Framing & Ideation",
-        "23 Jan | 10:30 AM-12:30 PM",
+        "27 Feb | 10:30 AM-12:30 PM",
         "Metrics & Data Analytics",
-        "23 Jan | 2:00 PM-4:00 PM",
+        "27 Feb | 2:00 PM-4:00 PM",
         "Mentor Lab - Milestone 2 Guidance",
-        "24 Jan | 10:30 AM-12:30 PM",
+        "28 Feb | 10:30 AM-12:30 PM",
         "Case Hours: Metrics",
-        "24 Jan | 2:00 PM-4:00 PM"
+        "28 Feb | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -297,13 +288,13 @@
       "week": "5",
       "topics": [
         "User Flows & Wireframing",
-        "30 Jan | 10:30 AM-12:30 PM",
+        "6 Mar | 10:30 AM-12:30 PM",
         "UX Design Foundations",
-        "30 Jan | 2:00 PM-4:00 PM",
+        "6 Mar | 2:00 PM-4:00 PM",
         "Mentor Labs - Milestone 2 Feedback",
-        "31 Jan | 10:30 AM-12:30 PM",
+        "7 Mar | 10:30 AM-12:30 PM",
         "Case Hours: Product Sense",
-        "31 Jan | 2:00 PM-4:00 PM"
+        "7 Mar | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -311,12 +302,10 @@
       "week": "6",
       "topics": [
         "Product Growth",
-        "6 Feb | 10:30 AM-12:30 PM",
-        "6 Feb | 2:00 PM-4:00 PM",
+        "13 Mar | 10:30 AM-12:30 PM",
+        "13 Mar | 2:00 PM-4:00 PM",
         "Mentor Labs - Milestone 3 Guidance",
-        "7 Feb | 10:30 AM-12:30 PM",
-        "Github & Cursor setup",
-        "7 Feb | 2:00 PM-4:00 PM"
+        "14 Mar | 10:30 AM-12:30 PM"
       ],
       "tools": [
         "MVP Prototyping with AI"
@@ -326,13 +315,11 @@
       "week": "7",
       "topics": [
         "Technology Fundamentals",
-        "13 Feb | 10:30 AM-12:30 PM",
+        "20 Mar | 10:30 AM-12:30 PM",
         "Introduction to APIs",
-        "13 Feb | 2:00 PM-4:00 PM",
-        "Mentor Labs - Milestone 3 Feedback",
-        "14 Feb | 10:30 AM-12:30 PM",
+        "20 Mar | 2:00 PM-4:00 PM",
         "Build Hours: Building with APIs",
-        "14 Feb | 2:00 PM-4:00 PM"
+        "21 Mar | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -340,27 +327,27 @@
       "week": "8",
       "topics": [
         "LLMs: How they Work",
-        "20 Feb | 10:30 AM-12:30 PM",
+        "27 Mar | 10:30 AM-12:30 PM",
         "Prompt Engineering",
-        "20 Feb | 2:00 PM-4:00 PM",
+        "27 Mar | 2:00 PM-4:00 PM",
+        "Build Hours: Building AI prototypes (frontend)",
+        "28 Mar | 10:30 AM-12:30 PM",
         "Build Hours: Building AI prototypes (backend)",
-        "21 Feb | 10:30 AM-12:30 PM",
-        "Build Hours: Building AI prototypes (Frontend)",
-        "21 Feb | 2:00 PM-4:00 PM"
+        "28 Mar | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
     {
       "week": "9",
       "topics": [
-        "RAG fundamentals & types",
-        "27 Feb | 10:30 AM-12:30 PM",
+        "RAGs & Fine Tuning",
+        "3 Apr | 10:30 AM-12:30 PM",
         "Advanced RAGs: Graph & Vector RAGs",
-        "27 Feb | 2:00 PM-4:00 PM",
-        "Build Hours: Building a RAG Chatbot",
-        "28 Feb | 10:30 AM-12:30 PM",
-        "Build Hours: Building a RAG Chatbot",
-        "28 Feb | 2:00 PM-4:00 PM"
+        "3 Apr | 2:00 PM-4:00 PM",
+        "Build Hours: RAG Chatbot",
+        "4 Apr | 10:30 AM-12:30 PM",
+        "Build Hours: RAG Chatbot",
+        "4 Apr | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -368,13 +355,13 @@
       "week": "10",
       "topics": [
         "Context Engineering: Sessions, Memory, Tools",
-        "6 Mar | 10:30 AM-12:30 PM",
+        "10 Apr | 10:30 AM-12:30 PM",
         "AI workflows, Agents & MCP",
-        "6 Mar | 2:00 PM-4:00 PM",
+        "10 Apr | 2:00 PM-4:00 PM",
         "Build Hours: Building linear AI workflows (with n8n)",
-        "7 Mar | 10:30 AM-12:30 PM",
+        "11 Apr | 10:30 AM-12:30 PM",
         "Build Hours: Building Agents (with Zapier)",
-        "7 Mar | 2:00 PM-4:00 PM"
+        "11 Apr | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -382,13 +369,13 @@
       "week": "11",
       "topics": [
         "AI Evals",
-        "13 Mar | 10:30 AM-12:30 PM",
+        "17 Apr | 10:30 AM-12:30 PM",
         "How to Test AI Products",
-        "13 Mar | 2:00 PM-4:00 PM",
+        "17 Apr | 2:00 PM-4:00 PM",
         "Build Hours: Creating test set and baseline score",
-        "14 Mar | 10:30 AM-12:30 PM",
+        "18 Apr | 10:30 AM-12:30 PM",
         "Build Hours: Building LLM judge & regression suite",
-        "14 Mar | 2:00 PM-4:00 PM"
+        "18 Apr | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -396,13 +383,13 @@
       "week": "12",
       "topics": [
         "Interview Preparation - Guesstimates",
-        "20 Mar | 10:30 AM-12:30 PM",
+        "24 Apr | 10:30 AM-12:30 PM",
         "Interview Preparation - RCAs",
-        "20 Mar | 2:00 PM-4:00 PM",
+        "24 Apr | 2:00 PM-4:00 PM",
         "Mock Interviews - RCAs",
-        "21 Mar | 10:30 AM-12:30 PM",
+        "25 Apr | 10:30 AM-12:30 PM",
         "Mock Interviews - Guesstimates",
-        "21 Mar | 2:00 PM-4:00 PM"
+        "25 Apr | 2:00 PM-4:00 PM"
       ],
       "tools": []
     },
@@ -410,13 +397,13 @@
       "week": "13",
       "topics": [
         "Interview Preparation - Product Design",
-        "27 Mar | 10:30 AM-12:30 PM",
+        "1 May | 10:30 AM-12:30 PM",
         "Interview Preparation - Metrics",
-        "27 Mar | 2:00 PM-4:00 PM",
+        "1 May | 2:00 PM-4:00 PM",
         "Mock Interviews - Product Design",
-        "28 Mar | 10:30 AM-12:30 PM",
+        "2 May | 10:30 AM-12:30 PM",
         "Mock Interviews - Metrics",
-        "28 Mar | 2:00 PM-4:00 PM",
+        "2 May | 10:30 AM-12:30 PM",
         "Frequently Asked Questions",
         "What is the NextLeap Product Manager Fellowship?",
         "Who is eligible to apply for the NextLeap Product Manager Fellowship?",
@@ -685,7 +672,7 @@
     "mock interviews"
   ],
   "source": "merged",
-  "last_updated": "2026-12-31T17:37:39.054096Z",
+  "last_updated": "2027-01-01T17:50:50.352160Z",
   "source_url": "https://nextleap.app/course/product-management-course",
   "live_classes": "100+ hours",
   "timeline": "4 months",
